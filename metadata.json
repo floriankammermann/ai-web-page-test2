@@ -1,0 +1,6 @@
+{
+  "name": "Schulplaner Pro",
+  "description": "Eine interaktive Anwendung zur Erstellung und Verwaltung von Schul-Stundenplänen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
